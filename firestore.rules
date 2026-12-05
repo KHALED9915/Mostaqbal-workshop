@@ -1,0 +1,65 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+    
+    // Reusable, hardened helpers
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+    
+    function incoming() {
+      return request.resource.data;
+    }
+    
+    function existing() {
+      return resource.data;
+    }
+    
+    function isValidProject(data) {
+      return data.id is string && data.id.size() <= 128 &&
+             data.nameAr is string && data.nameAr.size() <= 500 &&
+             data.nameEn is string && data.nameEn.size() <= 500 &&
+             data.departmentId is string && data.departmentId.size() <= 100 &&
+             data.projectTypeId is string && data.projectTypeId.size() <= 100 &&
+             data.year is number && data.year >= 1900 && data.year <= 2100 &&
+             data.clientAr is string && data.clientAr.size() <= 500 &&
+             data.clientEn is string && data.clientEn.size() <= 500 &&
+             data.valueAr is string && data.valueAr.size() <= 500 &&
+             data.valueEn is string && data.valueEn.size() <= 500 &&
+             data.descriptionAr is string && data.descriptionAr.size() <= 5000 &&
+             data.descriptionEn is string && data.descriptionEn.size() <= 5000 &&
+             data.documents is list && data.documents.size() <= 100;
+    }
+    
+    // Projects collection rules
+    match /projects/{projectId} {
+      allow get, list: if true;
+      allow create: if isValidId(projectId) && isValidProject(incoming()) && incoming().id == projectId;
+      allow update: if isValidId(projectId) && isValidProject(incoming()) && incoming().id == projectId;
+      allow delete: if isValidId(projectId);
+    }
+
+    // File bytes when Firebase Storage is not provisioned (chunked backups)
+    match /archiveFiles/{fileId} {
+      allow read, write: if isValidId(fileId);
+      match /chunks/{chunkId} {
+        allow read, write: if isValidId(fileId) && chunkId.matches('^[0-9]+$');
+      }
+    }
+
+    // Tombstones so project deletions sync to every device and are not restored from local cache
+    match /deletedProjects/{projectId} {
+      allow get, list: if true;
+      allow create, update: if isValidId(projectId) &&
+        incoming().deletedAt is number &&
+        incoming().deletedBy is string &&
+        incoming().deletedBy.size() <= 128;
+      allow delete: if false;
+    }
+  }
+}

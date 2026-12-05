@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MOSTAQBAL Archive — Simple Improvement Plan</title>
+  <style>
+    @page { size: A4; margin: 16mm; }
+    body { font-family: "Segoe UI", "Noto Naskh Arabic", Arial, sans-serif; color: #1f2933; font-size: 11pt; line-height: 1.5; margin: 0; }
+    h1 { color: #1a531b; font-size: 22pt; margin: 0 0 8px; }
+    h2 { color: #1a531b; font-size: 14pt; border-bottom: 2px solid #277D38; padding-bottom: 6px; margin-top: 22px; }
+    h3 { color: #277D38; font-size: 12pt; margin-top: 16px; }
+    p, li { margin: 0 0 8px; }
+    ul, ol { padding-left: 20px; margin-top: 6px; }
+    .cover { min-height: 240mm; display: flex; flex-direction: column; justify-content: space-between; page-break-after: always; padding: 24px; border: 1px solid #d9e2ec; background: linear-gradient(160deg, #f7fbf7, #fff 50%, #eef6ef); }
+    .bar { height: 8px; background: linear-gradient(90deg, #277D38, #1a531b); margin-bottom: 24px; }
+    .badge { display: inline-block; background: #e8f5e9; color: #1a531b; border: 1px solid #a5d6a7; padding: 4px 12px; border-radius: 999px; font-size: 9pt; font-weight: 700; }
+    .meta div { margin-bottom: 8px; }
+    .meta strong { display: inline-block; min-width: 130px; }
+    .ar { direction: rtl; text-align: right; }
+    .box { border: 1px solid #d9e2ec; border-radius: 10px; padding: 14px; margin: 12px 0; background: #fcfffc; }
+    .warn { background: #fff7ed; border-left: 5px solid #c2410c; padding: 12px 14px; margin: 12px 0; }
+    .ok { background: #e8f5e9; border-left: 5px solid #277D38; padding: 12px 14px; margin: 12px 0; }
+    .money { background: #eff6ff; border-left: 5px solid #2563eb; padding: 12px 14px; margin: 12px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 10pt; }
+    th, td { border: 1px solid #d9e2ec; padding: 9px 10px; vertical-align: top; text-align: left; }
+    th { background: #e8f5e9; color: #1a531b; }
+    .cost { white-space: nowrap; font-weight: 700; color: #1a531b; }
+    .must { color: #b91c1c; font-weight: 700; }
+    .soon { color: #c2410c; font-weight: 700; }
+    .page { page-break-before: always; }
+    .small { font-size: 9.5pt; color: #52606d; }
+    .big-number { font-size: 18pt; color: #277D38; font-weight: 800; }
+    .footer { font-size: 9pt; color: #52606d; border-top: 1px solid #d9e2ec; padding-top: 10px; }
+  </style>
+</head>
+<body>
+
+<section class="cover">
+  <div>
+    <div class="bar"></div>
+    <div class="badge">Simple Plan for Company Use</div>
+    <p class="small" style="margin-top:18px;">Improvement Plan &amp; Cost Estimate</p>
+    <h1>MOSTAQBAL Engineering Archive</h1>
+    <p style="font-size:13pt; color:#52606d; max-width:520px;">
+      What must be improved so the system is safe and ready for daily company use —
+      written in plain language, with a clear fixed price.
+    </p>
+    <div class="meta" style="margin-top:28px;">
+      <div><strong>Prepared for:</strong> MOSTAQBAL Engineering and Environmental Consultants</div>
+      <div><strong>Date:</strong> 17 November 2026</div>
+      <div><strong>Language:</strong> Easy English + short Arabic summary</div>
+      <div><strong>Platform:</strong> Firebase (free plan)</div>
+    </div>
+    <div class="ar" style="margin-top:28px;">
+      <h3 style="margin:0;">خطة تحسين بسيطة لأرشيف المستقبل الهندسي</h3>
+      <p class="small">ما الذي يجب تحسينه ليصبح النظام جاهزاً للاستخدام اليومي داخل الشركة — بأسعار واضحة ولغة سهلة.</p>
+    </div>
+  </div>
+  <div class="footer">
+    This plan focuses only on the most important work on Firebase (free plan).
+    The Claude AI key is paid separately by the company.
+  </div>
+</section>
+
+<section>
+  <h2>1. The short answer</h2>
+  <div class="ok">
+    <p><strong>Today:</strong> The system already works well as a demo. Staff can organize projects, upload files, and ask the AI questions.</p>
+    <p style="margin-bottom:0;"><strong>To be ready for real company use:</strong> we mainly need to make it <u>safe</u>, protect the AI bill, and make uploads more reliable. We do <u>not</u> need a big rebuild.</p>
+  </div>
+
+  <div class="money">
+    <div>Recommended package to make it ready for use:</div>
+    <div class="big-number">1,000 – 1,250 JOD</div>
+    <div class="small">About 2 weeks of focused work. Fixed low package — no platform change.</div>
+  </div>
+
+  <div class="ar box">
+    <strong>الخلاصة بالعربية</strong>
+    <p>النظام الحالي ممتاز كعرض تجريبي. ليصبح جاهزاً للاستخدام داخل الشركة نحتاج: حماية الدخول، حماية الملفات، حماية زر الذكاء الاصطناعي، وتحسين رفع الملفات. التكلفة المقترحة: <strong>١٬٠٠٠ – ١٬٢٥٠ دينار</strong>. العمل يبقى على Firebase (الخطة المجانية)، ومفتاح Claude يُدفع بشكل منفصل.</p>
+  </div>
+</section>
+
+<section class="page">
+  <h2>2. What is most important? (priority order)</h2>
+  <p>Think of these like fixing the locks on a building before adding new rooms.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:7%">#</th>
+        <th style="width:22%">What to improve</th>
+        <th>Why it matters (simple words)</th>
+        <th style="width:14%">Priority</th>
+        <th style="width:16%">Cost (JOD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><strong>Real login for staff</strong></td>
+        <td>Right now login is like a demo password. Anyone who guesses it can enter. We replace this with proper staff accounts (Firebase free login).</td>
+        <td class="must">Must do</td>
+        <td class="cost">250 – 300</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><strong>Protect files &amp; project data</strong></td>
+        <td>Files and project information should only be opened by people inside the company — not by strangers on the internet.</td>
+        <td class="must">Must do</td>
+        <td class="cost">200 – 250</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><strong>Protect the AI button</strong></td>
+        <td>Only logged-in staff should be able to ask the AI. This stops outsiders from wasting your Claude money.</td>
+        <td class="must">Must do</td>
+        <td class="cost">150 – 200</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><strong>Safer &amp; clearer file upload</strong></td>
+        <td>Check file type/size, show clearer progress, and reduce failed uploads when the internet is weak.</td>
+        <td class="soon">Should do</td>
+        <td class="cost">200 – 250</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><strong>Make AI answers more stable</strong></td>
+        <td>If the AI is slow or fails, the system retries politely, shows a clear message, and avoids sending huge files at once.</td>
+        <td class="soon">Should do</td>
+        <td class="cost">150 – 200</td>
+      </tr>
+      <tr>
+        <td colspan="4"><strong>Total for “ready for daily use”</strong> (points 1–5)</td>
+        <td class="cost">1,000 – 1,250</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warn">
+    <strong>Important:</strong> Points 1, 2, and 3 are the minimum. Without them, the system should not be opened to the whole company.
+  </div>
+</section>
+
+<section class="page">
+  <h2>3. What each point means in everyday language</h2>
+
+  <h3>1) Real login for staff — 250 to 300 JOD</h3>
+  <ul>
+    <li>Every person gets their own username/email and password.</li>
+    <li>Admin can add/edit projects; normal users can view and search.</li>
+    <li>Uses Firebase free login tools.</li>
+  </ul>
+
+  <h3>2) Protect files &amp; project data — 200 to 250 JOD</h3>
+  <ul>
+    <li>Close the “open door” on file storage.</li>
+    <li>Only signed-in staff can upload or download company documents.</li>
+  </ul>
+
+  <h3>3) Protect the AI button — 150 to 200 JOD</h3>
+  <ul>
+    <li>AI works only after login.</li>
+    <li>Add a simple daily limit per user so one person cannot burn the whole Claude budget by mistake.</li>
+    <li><strong>Claude payment stays separate</strong> — this work only protects that payment.</li>
+  </ul>
+
+  <h3>4) Safer &amp; clearer file upload — 200 to 250 JOD</h3>
+  <ul>
+    <li>Accept only useful file types (PDF, Word, Excel, etc.).</li>
+    <li>Show clear progress: uploading… done / failed / try again.</li>
+    <li>Better chance of success on slow internet.</li>
+  </ul>
+
+  <h3>5) Make AI answers more stable — 150 to 200 JOD</h3>
+  <ul>
+    <li>Clearer waiting messages.</li>
+    <li>Automatic second try if the AI is busy.</li>
+    <li>Better control so large files do not break the question.</li>
+  </ul>
+</section>
+
+<section class="page">
+  <h2>4. Suggested delivery packages</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:22%">Package</th>
+        <th>What you get</th>
+        <th style="width:14%">Time</th>
+        <th style="width:18%">Price (JOD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>A — Safety first</strong><br/><span class="small">Minimum</span></td>
+        <td>Real login + protect files/data + protect AI (points 1–3). Enough to open a small pilot group safely.</td>
+        <td>About 1 week</td>
+        <td class="cost">600 – 800</td>
+      </tr>
+      <tr>
+        <td><strong>B — Ready for company use</strong><br/><span class="small">Recommended</span></td>
+        <td>Everything in A, plus better uploads and more stable AI (points 1–5). Best choice to deliver for daily work.</td>
+        <td>About 2 weeks</td>
+        <td class="cost">1,000 – 1,250</td>
+      </tr>
+      <tr>
+        <td><strong>C — Extra later</strong><br/><span class="small">Optional</span></td>
+        <td>Admin reports, email alerts, stronger search, export reports. Nice, but not required to start.</td>
+        <td>Later, as needed</td>
+        <td class="cost">250 – 500 each</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="ok">
+    <strong>Recommendation:</strong> Choose <strong>Package B at 1,000 – 1,250 JOD</strong> to make the project ready for real company use.
+  </div>
+
+  <h2>5. What we will NOT spend money on right now</h2>
+  <p>To keep the price low and delivery fast, we skip these for later:</p>
+  <ul>
+    <li>Changing the platform (we stay on Firebase)</li>
+    <li>Big redesign of the screens</li>
+    <li>Advanced reports and dashboards</li>
+    <li>Complex company-wide permission trees (we start with Admin / User only)</li>
+  </ul>
+  <p>The current system already has the main value: archive + AI questions. We only harden it for real use on Firebase.</p>
+
+  <h2>6. How success looks</h2>
+  <ul>
+    <li>Staff log in with their own accounts</li>
+    <li>Files are private to the company</li>
+    <li>AI works only for logged-in staff, with usage control</li>
+    <li>Uploads are clearer and more reliable</li>
+    <li>System stays on Firebase free plan; Claude stays on its own paid key</li>
+  </ul>
+
+  <div class="ar box">
+    <h3 style="margin-top:0;">ملخص سريع بالعربية</h3>
+    <ol>
+      <li><strong>أهم شيء:</strong> تسجيل دخول حقيقي + حماية الملفات + حماية زر الذكاء الاصطناعي.</li>
+      <li><strong>بعدها:</strong> تحسين رفع الملفات وجعل إجابات الذكاء الاصطناعي أكثر ثباتاً.</li>
+      <li><strong>الحزمة الموصى بها:</strong> ١٬٠٠٠ – ١٬٢٥٠ دينار لتجهيز النظام للاستخدام اليومي.</li>
+      <li><strong>المنصة:</strong> Firebase (الخطة المجانية) — بدون تغيير المنصة.</li>
+      <li><strong>Claude:</strong> الدفع منفصل حسب الاستخدام.</li>
+    </ol>
+  </div>
+
+  <div class="footer" style="margin-top:28px;">
+    Assumptions: work done by one developer; prices in Jordanian Dinar; Firebase free plan for the app.
+    Claude AI is paid separately by the company.
+    <br/><br/>
+    Prepared for: MOSTAQBAL Engineering and Environmental Consultants — 17 November 2026
+  </div>
+</section>
+
+</body>
+</html>

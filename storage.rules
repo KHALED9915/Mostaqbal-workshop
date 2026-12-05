@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      // Archive app: allow uploads/downloads for shared project files.
+      // Tighten later with Firebase Auth if needed.
+      allow read, write: if true;
+    }
+  }
+}

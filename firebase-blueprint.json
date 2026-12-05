@@ -1,0 +1,78 @@
+{
+  "entities": {
+    "project": {
+      "title": "Project",
+      "description": "An archived engineering or architectural project containing metadata and documents",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier of the project"
+        },
+        "nameAr": {
+          "type": "string",
+          "description": "Project name in Arabic"
+        },
+        "nameEn": {
+          "type": "string",
+          "description": "Project name in English"
+        },
+        "departmentId": {
+          "type": "string",
+          "description": "The engineering department ID (e.g. electrical, mechanical)"
+        },
+        "projectTypeId": {
+          "type": "string",
+          "description": "The category of construction project"
+        },
+        "year": {
+          "type": "number",
+          "description": "Completion or construction year"
+        },
+        "clientAr": {
+          "type": "string",
+          "description": "Client name in Arabic"
+        },
+        "clientEn": {
+          "type": "string",
+          "description": "Client name in English"
+        },
+        "valueAr": {
+          "type": "string",
+          "description": "Project financial value description in Arabic"
+        },
+        "valueEn": {
+          "type": "string",
+          "description": "Project financial value description in English"
+        },
+        "descriptionAr": {
+          "type": "string",
+          "description": "Detailed description in Arabic"
+        },
+        "descriptionEn": {
+          "type": "string",
+          "description": "Detailed description in English"
+        },
+        "floors": {
+          "type": "number",
+          "description": "Number of floors (optional)"
+        },
+        "totalArea": {
+          "type": "number",
+          "description": "Total area in square meters (optional)"
+        },
+        "documents": {
+          "type": "array",
+          "description": "List of blueprints, designs, and BOQ files associated with this project"
+        }
+      },
+      "required": ["id", "nameAr", "nameEn", "departmentId", "projectTypeId", "year", "documents"]
+    }
+  },
+  "firestore": {
+    "projects/{projectId}": {
+      "schema": "project",
+      "description": "Collection of all archived projects"
+    }
+  }
+}

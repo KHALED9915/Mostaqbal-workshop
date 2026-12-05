@@ -1,0 +1,6 @@
+{
+  "name": "MOSTAQBAL Archive",
+  "description": "Internal archive of past projects for MOSTAQBAL Engineering and Environmental Consultants, organized by department and type.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
